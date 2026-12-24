@@ -1,0 +1,6 @@
+{
+  "name": "SlotSlide",
+  "description": "A tactile sliding screw puzzle game blending groove-sliding mechanics with glossy, minimalist ring aesthetics across five handcrafted levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

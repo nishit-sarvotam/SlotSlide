@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fredoka', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    background-color: #fff6e6;
+    color: #7a4e24;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Soft playful cream button matching Ring Tangle icon controls */
+.rt-icon-btn {
+  background: linear-gradient(180deg, #fffdf9 0%, #fff4e1 100%);
+  color: #8f5c2d;
+  border: 1.5px solid #f2dfc2;
+  box-shadow:
+    0 3px 0 #e8cfa9,
+    0 6px 14px rgba(154, 102, 44, 0.14);
+}
+.rt-icon-btn:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #ffefd2 100%);
+  transform: translateY(-1px);
+}
+.rt-icon-btn:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 1px 0 #e8cfa9,
+    0 2px 6px rgba(154, 102, 44, 0.12);
+}
+
+/* Glossy 3D outlined title stroke echoing ROTATE THE RINGS */
+.rt-title-stroke {
+  -webkit-text-stroke: 6px #6b4986;
+  paint-order: stroke fill;
+  text-shadow: 0 5px 0 #533669, 0 10px 22px rgba(90, 56, 114, 0.22);
+}
+
+.rt-pill-level {
+  background: linear-gradient(180deg, #f8e8cc 0%, #f1dcb8 100%);
+  color: #8b5b2c;
+  box-shadow:
+    inset 0 2px 3px rgba(168, 118, 60, 0.12),
+    0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.rt-ring-band {
+  background-color: #f9ead1;
+  background-image:
+    radial-gradient(circle at 10% 72%, transparent 24px, #f2dec0 24.5px, #f2dec0 35px, transparent 35.5px),
+    radial-gradient(circle at 28% 22%, transparent 18px, #f2dec0 18.5px, #f2dec0 27px, transparent 27.5px),
+    radial-gradient(circle at 52% 84%, transparent 22px, #f2dec0 22.5px, #f2dec0 32px, transparent 32.5px),
+    radial-gradient(circle at 76% 28%, transparent 20px, #f2dec0 20.5px, #f2dec0 29px, transparent 29.5px),
+    radial-gradient(circle at 92% 76%, transparent 26px, #f2dec0 26.5px, #f2dec0 37px, transparent 37.5px);
+}
+
+@keyframes modalPop {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-pop {
+  animation: modalPop 230ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-pop {
+    animation: none;
+  }
+}
